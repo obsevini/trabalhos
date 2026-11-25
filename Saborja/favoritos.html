@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SaborJá - delivery de comida">
+  <title>Favoritos | SaborJá</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span>●</span> saborjá</a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="restaurantes.html">Restaurantes</a>
+      <a href="ofertas.html">Ofertas</a>
+      <a href="cupons.html">Cupons</a>
+      <a href="ajuda.html">Ajuda</a>
+    </nav>
+    <div class="top-actions">
+      <a href="login.html">Entrar</a>
+      <a class="fav-link" href="favoritos.html" aria-label="Favoritos">
+        ♥ <span class="fav-text">Favoritos</span> <b id="favCount" hidden>0</b>
+      </a>
+      <a class="cart-link" href="carrinho.html">
+        🛒 Carrinho <b id="cartCount">0</b>
+      </a>
+    </div>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </header>
+
+  <main class="container">
+    <div class="page-heading">
+      <p>Seus restaurantes preferidos ficam aqui.</p>
+    </div>
+    <h1>Seus favoritos</h1>
+
+    <h2>Produtos</h2>
+    <div class="cards" id="favProducts"></div>
+
+    <h2>Restaurantes</h2>
+    <div class="cards" id="favRestaurants"></div>
+
+    <button class="outline" id="clearFavorites">Limpar favoritos</button>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+
+  <footer>
+    <div class="brand">● saborjá</div>
+    <p>Comida boa aproxima pessoas. © 2026 SaborJá — Projeto acadêmico demonstrativo.</p>
+    <div class="footer-links">
+      <a href="ajuda.html">Ajuda</a>
+      <a href="perfil.html">Minha conta</a>
+      <a href="restaurantes.html">Restaurantes</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>document.body.dataset.page="favorites";</script>
+</body>
+</html>

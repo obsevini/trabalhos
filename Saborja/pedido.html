@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SaborJá - delivery de comida">
+  <title>Pedido confirmado | SaborJá</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span>●</span> saborjá</a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="restaurantes.html">Restaurantes</a>
+      <a href="ofertas.html">Ofertas</a>
+      <a href="cupons.html">Cupons</a>
+      <a href="ajuda.html">Ajuda</a>
+    </nav>
+    <div class="top-actions">
+      <a href="login.html">Entrar</a>
+      <a class="fav-link" href="favoritos.html" aria-label="Favoritos">
+        ♥ <span class="fav-text">Favoritos</span> <b id="favCount" hidden>0</b>
+      </a>
+      <a class="cart-link" href="carrinho.html">
+        🛒 Carrinho <b id="cartCount">0</b>
+      </a>
+    </div>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </header>
+
+  <main class="container">
+    <div class="page-heading">
+      <p>Seu pedido foi enviado para a cozinha.</p>
+    </div>
+    <div class="success-mark">✓</div>
+    <h1>Pedido confirmado!</h1>
+    <p>Seu pedido <strong>#SJ2048</strong> foi enviado para o restaurante.</p>
+
+    <div class="panel">
+      <h2>Previsão de entrega</h2>
+      <p class="big-time">35–45 min</p>
+      <p>Você pode acompanhar cada etapa em tempo real.</p>
+      <a class="btn" href="acompanhar.html">Acompanhar pedido</a>
+    </div>
+
+    <div class="panel wide" id="orderPanel" hidden>
+      <h2>Resumo do pedido</h2>
+      <div class="order-summary" id="orderRecap"></div>
+    </div>
+
+    <div class="panel wide">
+      <h2>Rota da entrega</h2>
+      <p class="muted" id="routeStatus">Preparando o mapa...</p>
+      <p>
+        <b>Saída:</b> Burguer House — Rua XV de Novembro, 1000, Centro, Curitiba/PR
+        <small class="muted">(endereço fictício)</small>
+      </p>
+      <p><b>Entrega:</b> <span id="routeAddress">—</span></p>
+      <div class="route-summary" id="routeSummary" hidden>
+        <div>
+          <small>Distância</small>
+          <b id="routeDist"></b>
+        </div>
+        <div>
+          <small>Tempo de carro</small>
+          <b id="routeTime"></b>
+        </div>
+      </div>
+      <div id="map" role="img" aria-label="Mapa com a rota de entrega"></div>
+      <ol id="routeSteps" class="route-steps"></ol>
+      <p class="muted api-note">Mapa © Esri · rota via OSRM · endereço localizado via Nominatim.</p>
+    </div>
+
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+
+  <footer>
+    <div class="brand">● saborjá</div>
+    <p>Comida boa aproxima pessoas. © 2026 SaborJá — Projeto acadêmico demonstrativo.</p>
+    <div class="footer-links">
+      <a href="ajuda.html">Ajuda</a>
+      <a href="perfil.html">Minha conta</a>
+      <a href="restaurantes.html">Restaurantes</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/app.js"></script>
+  <script>document.body.dataset.page="order";</script>
+</body>
+</html>

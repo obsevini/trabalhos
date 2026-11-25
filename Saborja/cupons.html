@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SaborJá - delivery de comida">
+  <title>Cupons | SaborJá</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span>●</span> saborjá</a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="restaurantes.html">Restaurantes</a>
+      <a href="ofertas.html">Ofertas</a>
+      <a href="cupons.html">Cupons</a>
+      <a href="ajuda.html">Ajuda</a>
+    </nav>
+    <div class="top-actions">
+      <a href="login.html">Entrar</a>
+      <a class="fav-link" href="favoritos.html" aria-label="Favoritos">
+        ♥ <span class="fav-text">Favoritos</span> <b id="favCount" hidden>0</b>
+      </a>
+      <a class="cart-link" href="carrinho.html">
+        🛒 Carrinho <b id="cartCount">0</b>
+      </a>
+    </div>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </header>
+
+  <main class="container">
+    <div class="page-heading">
+      <p>Economize no próximo pedido.</p>
+    </div>
+    <h1>Cupons disponíveis</h1>
+    <p>Use um código na finalização do pedido.</p>
+
+    <div class="coupon">
+      <div>
+        <b>10% OFF</b>
+        <p>Em pedidos acima de R$ 40</p>
+      </div>
+      <strong>SABOR10</strong>
+      <button class="outline" data-copy="SABOR10">Copiar</button>
+    </div>
+
+    <div class="coupon">
+      <div>
+        <b>R$ 8 de desconto</b>
+        <p>Para sua próxima compra</p>
+      </div>
+      <strong>VEMPROSABOR</strong>
+      <button class="outline" data-copy="VEMPROSABOR">Copiar</button>
+    </div>
+
+    <p id="couponMessage" class="muted"></p>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+
+  <footer>
+    <div class="brand">● saborjá</div>
+    <p>Comida boa aproxima pessoas. © 2026 SaborJá — Projeto acadêmico demonstrativo.</p>
+    <div class="footer-links">
+      <a href="ajuda.html">Ajuda</a>
+      <a href="perfil.html">Minha conta</a>
+      <a href="restaurantes.html">Restaurantes</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>document.body.dataset.page="coupons";</script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SaborJá - delivery de comida">
+  <title>Restaurantes | SaborJá</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span>●</span> saborjá</a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="restaurantes.html">Restaurantes</a>
+      <a href="ofertas.html">Ofertas</a>
+      <a href="cupons.html">Cupons</a>
+      <a href="ajuda.html">Ajuda</a>
+    </nav>
+    <div class="top-actions">
+      <a href="login.html">Entrar</a>
+      <a class="fav-link" href="favoritos.html" aria-label="Favoritos">
+        ♥ <span class="fav-text">Favoritos</span> <b id="favCount" hidden>0</b>
+      </a>
+      <a class="cart-link" href="carrinho.html">
+        🛒 Carrinho <b id="cartCount">0</b>
+      </a>
+    </div>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </header>
+
+  <main class="container">
+    <style>
+      .page-intro{background:#fff4f1;padding:28px;border-radius:18px;margin-bottom:24px}.page-intro h1{margin:8px 0}
+    </style>
+    <div class="page-heading">
+      <p>Encontre lugares incríveis perto de você.</p>
+    </div>
+    <section class="page-intro">
+      <span class="eyebrow">PARA TODOS OS GOSTOS</span>
+      <h1>Restaurantes</h1>
+      <p>Escolha seu próximo destino gastronômico.</p>
+      <input id="searchRestaurant" class="search" placeholder="Buscar restaurante ou culinária...">
+    </section>
+
+    <div class="cards" id="restaurantList">
+      <article class="food-card" data-name="Burguer House hamburguer">
+        <div class="food-emoji">🍔</div>
+        <h3>Burguer House</h3>
+        <p>Hambúrguer • 30–40 min</p>
+        <b>★ 4,8</b>
+        <a class="btn small" href="restaurante.html?id=burguer-house">Ver cardápio</a>
+      </article>
+      <article class="food-card" data-name="Pizza da Nonna italiana pizza">
+        <div class="food-emoji">🍕</div>
+        <h3>Pizza da Nonna</h3>
+        <p>Italiana • 35–50 min</p>
+        <b>★ 4,7</b>
+        <a class="btn small" href="restaurante.html?id=pizza-da-nonna">Ver cardápio</a>
+      </article>
+      <article class="food-card" data-name="Sushi Zen japonesa sushi">
+        <div class="food-emoji">🍣</div>
+        <h3>Sushi Zen</h3>
+        <p>Japonesa • 25–40 min</p>
+        <b>★ 4,9</b>
+        <a class="btn small" href="restaurante.html?id=sushi-zen">Ver cardápio</a>
+      <article class="food-card" data-name="Doce Momento sobremesa sobremesas doces">
+        <div class="food-emoji">🍰</div>
+        <h3>Doce Momento</h3>
+        <p>Sobremesas • 20–35 min</p>
+        <b>★ 4,8</b>
+        <a class="btn small" href="restaurante.html?id=doce-momento">Ver cardápio</a>
+      </article>
+    </div>
+
+    <p id="emptySearch" class="muted" hidden>Nenhum restaurante encontrado.</p>
+
+    <section class="states-section">
+      <div class="section-head">
+        <h2>Onde estamos</h2>
+        <span id="statesCount"></span>
+      </div>
+      <select id="stateFilter" class="search" aria-label="Filtrar por estado">
+        <option value="">Todos os estados</option>
+      </select>
+      <div id="stateList" class="state-list">
+        <p class="muted">Carregando estados...</p>
+      </div>
+      <p class="muted api-note">Lista de estados fornecida pela API do IBGE.</p>
+    </section>
+
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+
+  <footer>
+    <div class="brand">● saborjá</div>
+    <p>Comida boa aproxima pessoas. © 2026 SaborJá — Projeto acadêmico demonstrativo.</p>
+    <div class="footer-links">
+      <a href="ajuda.html">Ajuda</a>
+      <a href="perfil.html">Minha conta</a>
+      <a href="restaurantes.html">Restaurantes</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>document.body.dataset.page="restaurants";</script>
+</body>
+</html>
